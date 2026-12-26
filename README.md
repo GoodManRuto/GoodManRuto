@@ -2,8 +2,6 @@
 
 <img src="banner.svg" width="100%" alt="GoodManルト"/>
 
-![Experience](https://img.shields.io/badge/EXPERIENCE-7%2B_YEARS-ff5500?style=for-the-badge&labelColor=0d0d0d)
-![Since](https://img.shields.io/badge/SINCE-2019-e60000?style=for-the-badge&labelColor=0d0d0d)
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-00ff66?style=for-the-badge&labelColor=0d0d0d)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:b34700,50:0d0000,100:b30000&height=4" width="100%"/>
@@ -12,7 +10,7 @@
 
 ## 👋 About Me
 
-> **Security researcher & full-stack developer** hunting vulnerabilities since 2019. I break things to make them unbreakable, then build them right.
+> **Security researcher & full-stack developer**. I break things to make them unbreakable, then build them right.
 
 <div align="center">
 
@@ -20,7 +18,6 @@
 |---|---|
 | **Alias** | GoodManルト |
 | **Role** | Security Researcher & Developer |
-| **In Security Since** | 2019 (7+ years) |
 | **Focus** | AppSec / Pentesting / Code Review |
 | **Learning** | DevSecOps / Cloud / Cross-Platform Security |
 | **Mission** | Securing digital infrastructure, one commit at a time |
@@ -36,24 +33,9 @@
 $ ./init_profile.sh
 
 [ OK ] Identity ....... GoodManルト
-[ OK ] Experience ..... 7+ years
 [ OK ] Mission ........ Secure the web
 [ OK ] System ready.
 ```
-
-## 🗺️ Journey
-
-```text
-2019   |  Started in cybersecurity
-       |
-2020+  |  Web application and network security
-       |
-NOW    |  Cloud Security
-       |  DevSecOps
-       |  Cross-Platform Security
-```
-
----
 
 ## 💻 What I Do
 
@@ -64,22 +46,6 @@ NOW    |  Cloud Security
 | Threat Modeling | Identify risks before the code exists |
 | Secure Code Review | Audit source code for security flaws |
 | Bug Bounty | Report real vulnerabilities, responsibly |
-
-## 📊 Skill Level
-
-```text
-Web Pentest      [#########-]  90%
-OWASP Top 10     [#########-]  90%
-Bug Bounty       [#########-]  90%
-Code Review      [########--]  80%
-Python           [########--]  80%
-JavaScript       [#######---]  70%
-C++              [#####-----]  50%
-Cross-Platform   [#####-----]  50%
-Cloud Security   [####------]  40%
-```
-
----
 
 ## 🧰 Arsenal
 
