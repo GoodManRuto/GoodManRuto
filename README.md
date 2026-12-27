@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="GoodManルト"/>
+<img src="banner.gif" width="100%" alt="GoodManルト"/>
 
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-000000?style=for-the-badge&labelColor=555555)
 
